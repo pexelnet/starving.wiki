@@ -1,1 +1,1 @@
-Welcome to the starving wiki!
+Na pravo v sidebare sa nachádzajú jednotlivé stránky tejto wikipédie.
